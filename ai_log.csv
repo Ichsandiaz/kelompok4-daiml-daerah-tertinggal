@@ -1,0 +1,2 @@
+no,minggu,anggota,wbs_id,alat,zona,tujuan,ringkasan_prompt,output_dipakai,verifikasi,lokasi
+1,11,M Ichsan Diaz P (DE+OPS),1.4 & 2.2,Gemini,Kuning,Membuat kerangka repo dan template notebook EDA awal,"Buatkan struktur repo standar DAIML, kartu data, preprocessing anti-leakage, dan notebook 01_eda.ipynb",Sebagian,"Dijalankan ulang dari awal di VS Code lokal; seluruh kolom dan statistik dicocokkan dengan master_features_v4.csv",notebooks/01_eda.ipynb & src/preprocessing.py
