@@ -1,0 +1,10 @@
+Model,Split,Accuracy,Precision,Recall,F1,ROC-AUC,PR-AUC
+Dummy (Most Frequent),Train,0.9416,0.0,0.0,0.0,0.5,0.0584
+Dummy (Most Frequent),Test,0.9417,0.0,0.0,0.0,0.5,0.0583
+Dummy (Most Frequent),Selisih (Train-Test),-0.0001,0.0,0.0,0.0,0.0,0.0001
+Logistic Regression (Default),Train,0.9951,1.0,0.9167,0.9565,0.9998,0.9968
+Logistic Regression (Default),Test,0.9903,1.0,0.8333,0.9091,1.0,1.0
+Logistic Regression (Default),Selisih (Train-Test),0.0048,0.0,0.0834,0.0474,-0.0002,-0.0032
+Logistic Regression (Balanced),Train,0.9927,0.8889,1.0,0.9412,0.9998,0.9966
+Logistic Regression (Balanced),Test,0.9612,0.6,1.0,0.75,1.0,1.0
+Logistic Regression (Balanced),Selisih (Train-Test),0.0315,0.2889,0.0,0.1912,-0.0002,-0.0034

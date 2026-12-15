@@ -1,0 +1,15 @@
+Pulau,Skema,Total,Tertinggal,FP,FN,Error,Error (%)
+Papua,23 Fitur (Random Forest),42,26,3,9,12,28.57
+Bali & Nusa Tenggara,23 Fitur (Random Forest),41,3,0,3,3,7.32
+Kalimantan,23 Fitur (Random Forest),56,0,1,0,1,1.79
+Maluku,23 Fitur (Random Forest),21,0,1,0,1,4.76
+Sumatera,23 Fitur (Random Forest),154,1,0,1,1,0.65
+Jawa,23 Fitur (Random Forest),119,0,0,0,0,0.0
+Sulawesi,23 Fitur (Random Forest),81,0,0,0,0,0.0
+Bali & Nusa Tenggara,29 Fitur (Logistic Regression),41,3,0,3,3,7.32
+Papua,29 Fitur (Logistic Regression),42,26,0,2,2,4.76
+Sumatera,29 Fitur (Logistic Regression),154,1,0,1,1,0.65
+Jawa,29 Fitur (Logistic Regression),119,0,0,0,0,0.0
+Kalimantan,29 Fitur (Logistic Regression),56,0,0,0,0,0.0
+Maluku,29 Fitur (Logistic Regression),21,0,0,0,0,0.0
+Sulawesi,29 Fitur (Logistic Regression),81,0,0,0,0,0.0

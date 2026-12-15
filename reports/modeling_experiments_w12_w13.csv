@@ -1,0 +1,19 @@
+Eksperimen,Model,Train F1,Val F1 (CV),Test F1,Gap,Status
+Exp 1 - 29 Fitur (Awal),Logistic Regression,0.9564,0.9333,0.9091,0.0231,Good Generalization
+Exp 1 - 29 Fitur (Awal),Random Forest,1.0,0.9556,0.7692,0.0444,Overfitting
+Exp 1 - 29 Fitur (Awal),SVM (RBF),0.9564,0.8778,0.6667,0.0786,Good Generalization
+Exp 2 - 23 Fitur (Awal),Logistic Regression,0.7905,0.6029,0.4,0.1876,Overfitting
+Exp 2 - 23 Fitur (Awal),Random Forest,1.0,0.7187,0.6,0.2813,Overfitting
+Exp 2 - 23 Fitur (Awal),SVM (RBF),0.7258,0.6421,0.5,0.0837,Overfitting
+Exp 3 - 29 Fitur (Tuned),Logistic Regression,0.9564,0.9556,0.6667,0.0008,Good Generalization
+Exp 3 - 29 Fitur (Tuned),Random Forest,0.9787,0.9556,0.7692,0.0231,Good Generalization
+Exp 3 - 29 Fitur (Tuned),SVM,0.9564,0.9333,0.6667,0.0231,Good Generalization
+Exp 3 - 23 Fitur (Tuned),Logistic Regression,0.7282,0.6048,0.4,0.1234,Overfitting
+Exp 3 - 23 Fitur (Tuned),Random Forest,0.9897,0.8078,0.6,0.1819,Overfitting
+Exp 3 - 23 Fitur (Tuned),SVM,0.7351,0.6698,0.5,0.0653,Good Generalization
+Exp 4 - GroupKFold (29 Fitur),Logistic Regression,,0.8889,,,Lintas Provinsi
+Exp 4 - GroupKFold (29 Fitur),Random Forest,,0.8302,,,Lintas Provinsi
+Exp 4 - GroupKFold (29 Fitur),SVM,,0.8929,,,Lintas Provinsi
+Exp 4 - GroupKFold (23 Fitur),Logistic Regression,,0.4348,,,Lintas Provinsi
+Exp 4 - GroupKFold (23 Fitur),Random Forest,,0.6538,,,Lintas Provinsi
+Exp 4 - GroupKFold (23 Fitur),SVM,,0.6047,,,Lintas Provinsi

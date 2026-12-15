@@ -1,0 +1,7 @@
+Skema,Model,Val F1 Awal,Val F1 Tuned,Gap Awal,Gap Tuned,Test F1 Awal,Test F1 Tuned,Status Akhir
+29 Fitur,Logistic Regression,0.9333,0.9556,0.0231,0.0008,0.9091,0.6667,Good Generalization
+29 Fitur,Random Forest,0.9556,0.9556,0.0444,0.0231,0.7692,0.7692,Good Generalization
+29 Fitur,SVM,0.8778,0.9333,0.0786,0.0231,0.6667,0.6667,Good Generalization
+23 Fitur,Logistic Regression,0.6029,0.6048,0.1876,0.1234,0.4,0.4,Overfitting
+23 Fitur,Random Forest,0.7187,0.8078,0.2813,0.1819,0.6,0.6,Overfitting
+23 Fitur,SVM,0.6421,0.6698,0.0837,0.0653,0.5,0.5,Good Generalization
